@@ -7,7 +7,7 @@ I came to code from hospitality, where I worked as a freelance manager and ran m
 ## What I'm working on
 
 - **Bibli** – a companion app for readers, built with TypeScript, React Native, Expo and Supabase. The code is private, but I'm happy to give a demo.
-- **[Avocado Toast Studio](WEBSITE-LINK)** – our studio website, built with Next.js, TypeScript and Tailwind CSS.
+- **(https://avocado-toast-studio.netlify.app/)** – our studio website, built with Next.js, TypeScript and Tailwind CSS.
 
 ## What I work with
 
